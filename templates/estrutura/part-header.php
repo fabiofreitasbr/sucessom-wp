@@ -54,8 +54,8 @@
     </div>
     </div>
 </header>
-<nav
-    class="block md:hidden z-40 w-full h-screen bg-coolGray-950 fixed px-6 pt-28 transition-all duration-300 ease-in-out ">
+<nav id="header-bar-mobile" 
+    class="block md:hidden z-40 w-full h-screen bg-coolGray-950 fixed px-6 pt-28 transition-all duration-300 ease-in-out -right-full">
     <div class="container mx-auto">
         <ul class="flex flex-col gap-5 xl:gap-10 text-xl font-medium">
             <li>
