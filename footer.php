@@ -60,6 +60,8 @@
             </div>
         </div>
     </footer>
-    <?php wp_footer(); ?>
+
+    <script src="<?php echo get_bloginfo('template_url'); ?>/js/script.js?v=1.0.4"></script>
+    <?php echo wp_footer() ?>
     </body>
 </html>
