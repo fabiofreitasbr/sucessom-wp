@@ -24,20 +24,25 @@ document.addEventListener('DOMContentLoaded', function () {
 });
 
 // FUNCIONAMENTO DO MENU
+var buttonMenuMobile = document.getElementById("mobile-menu-hamburger");
+var buttonMenu = document.getElementById("header-bar-mobile-close");
+var headerBarMobile = document.getElementById('header-bar-mobile');
 function toggleMenu () {
     document.querySelector('.hamburger').classList.toggle('is-active');
-    document.getElementById('header-bar-mobile').classList.toggle('-right-full');
-    document.getElementById('header-bar-mobile').classList.toggle('right-0');
+    headerBarMobile.classList.toggle('-right-full');
+    headerBarMobile.classList.toggle('right-0');
 }
-var buttonMenu = document.getElementById("mobile-menu-hamburger");
+if (buttonMenuMobile) {
+    buttonMenuMobile.addEventListener('click', function () {
+        toggleMenu();
+    });
+}
 if (buttonMenu) {
     buttonMenu.addEventListener('click', function () {
         toggleMenu();
     });
-}
-var buttonMenu = document.getElementById("header-bar-mobile-close");
-if (buttonMenu) {
-    buttonMenu.addEventListener('click', function () {
+}if (headerBarMobile) {
+    headerBarMobile.addEventListener('click', function () {
         toggleMenu();
     });
 }
